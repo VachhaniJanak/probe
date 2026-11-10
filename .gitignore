@@ -1,0 +1,9 @@
+# Ignore all hidden files and directories
+.*
+
+# Allow tracking of the .gitignore file itself
+!.gitignore
+
+# Compiled object files
+build
+test/img
